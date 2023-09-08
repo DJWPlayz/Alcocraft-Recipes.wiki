@@ -1,4 +1,4 @@
-# Repcipes
+# Recipes
 1. 
 
 2. 
