@@ -1,3 +1,13 @@
 # Alcocraft: Beer & Stuff
 Crafting and Brewing recipes for Alcocraft: Beer & Stuff and Alcocraft+
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fmedia.forgecdn.net%2Fattachments%2F466%2F123%2F2022-06-01_18.png&tbnid=jYfBMtL78_pstM&vet=12ahUKEwjT3pWi4pqBAxWhk4QIHfK7BNUQMygAegQIARBJ..i&imgrefurl=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Falcocraft-beer-and-stuff&docid=IM8b5qduk-4OqM&w=1920&h=1080&q=alcocraft&client=opera-gx&ved=2ahUKEwjT3pWi4pqBAxWhk4QIHfK7BNUQMygAegQIARBJ)
+![image](https://github.com/DJWPlayz/Alcocraft-Recipes/assets/144403269/9e525ab3-d25e-40e9-ab85-0bdf7bca0088)
+
+Alcocraft is about brewing and drinking alcohol.
+
+Build your own hop farm. Craft your first Keg and start brewing alcohol.
+
+There are currently 12 types of drinks available in the mod (more to come). Each of them has its own special effects that will spice up your survival experience.
+
+As soon as the alcohol is brewed, call your friends and share with them the coolness of a delicious drink. Or drink it all yourself :)
+
+This mod is currently for Forge only.
